@@ -1,1 +1,1 @@
-*Beskriv de säkerhets- och behörighetsförutsättningar som gäller för att ansluta till och använda denna IG:s gränssnitt, t.ex. autentiseringsmetod, behörighetsmodell och eventuella krav på samtycke. Hänvisa till Ineras generella säkerhetskrav på [FHIR på Inera](https://fhir.inera.se/) där tillämpligt.*
+*Beskriv de säkerhets- och behörighetsförutsättningar som gäller för IG:ns gränssnitt, exempelvis autentisering, behörighetsmodell och eventuella krav på samtycke. Lägg till länkar till Region Stockholms generella säkerhetsriktlinjer när de finns.*

@@ -1,1 +1,1 @@
-*Beskriv hur fel ska rapporteras, t.ex. via `OperationOutcome`. Ange vilka statuskoder och felkoder som kan förekomma och vad de betyder för respektive interaktion.*
+*Beskriv hur fel i Region Stockholms lösning ska rapporteras, t.ex. via `OperationOutcome`. Ange vilka statuskoder och felkoder som kan förekomma och vad de betyder för respektive interaktion. Lägg till en länk till generella riktlinjer när de finns.*

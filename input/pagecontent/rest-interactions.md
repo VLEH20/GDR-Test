@@ -1,4 +1,4 @@
-*Beskriv vilka REST-interaktioner (read, search, create, update, ...) varje roll ska stödja, för vilka resurser/profiler. Lista de sökparametrar som stöds per resurs, inklusive eventuella kombinationer som ska stödjas.*
+*Beskriv vilka REST-interaktioner (read, search, create, update, ...) varje roll i Region Stockholms lösning ska stödja, för vilka resurser/profiler. Lista de sökparametrar som stöds per resurs, inklusive eventuella kombinationer som ska stödjas.*
 
 | Resurs/Profil | Interaktion | Sökparametrar |
 |----------------|-------------|----------------|

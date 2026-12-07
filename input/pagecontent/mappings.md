@@ -4,7 +4,7 @@ Denna sida dokumenterar vilka delar av informationsunderlaget (se [Informationsu
 
 ### Omfattade delar
 
-*Ange vilka kapitel, processer eller entiteter i informationsspecifikationen som denna IG realiserar i FHIR.*
+*Ange vilka kapitel, processer eller entiteter i informationsspecifikationen som denna IG för Region Stockholm realiserar i FHIR.*
 
 ---
 
