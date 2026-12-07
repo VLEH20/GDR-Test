@@ -1,10 +1,10 @@
 Denna sida beskriver informationsunderlaget som denna Implementation Guide bygger på. Detaljerade begrepps- och informationsmodeller, samt fullständiga processbeskrivningar, återfinns i den informationsspecifikation som anges nedan — de upprepas inte här för att undvika dubbeldokumentation som kan glida isär över tid.
 
-*Ange vilken informationsspecifikation denna IG baseras på.*
+*Ange vilken informationsspecifikation inom eller utanför Region Stockholm som denna IG baseras på.*
 
 | | |
 |---|---|
-| **Informationsspecifikation** | *[Namn på informationsspecifikationen]([länk till publicerat dokument])* |
+| **Informationsspecifikation** | *Namn och länk till publicerat dokument* |
 | **Version** | *[Version/datum för den informationsspecifikation som denna IG realiserar]* |
 
 **Länkar:**

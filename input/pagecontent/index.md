@@ -2,7 +2,7 @@
 
 *Ange ett namn som ringar in det avgränsade område som denna IG realiserar, t.ex. "Genomic Data Repository".*
 
-*Välj ett kort, stabilt och beskrivande namn som speglar informationsmängden eller API:ets syfte, snarare än projekt-, organisations- eller versionsnamn. Domännamnet (canonical URL) ska ligga under en långsiktigt förvaltad region Stockholm-domän, `https://pub.regionstockholm.se/fhir/ImplementationsGuide/<namn>`, och ska inte innehålla versionsnummer eftersom versioner hanteras i FHIR-paketet och Implementation Guidens metadata. Använd samma namn konsekvent i paketnamn, repository, canonical URL och dokumentation för att underlätta identifiering och återanvändning."*
+*Välj ett kort, stabilt och beskrivande namn som speglar informationsmängden eller API:ets syfte. Den föreslagna canonical-adressen är `https://pub.regionstockholm.se/fhir/ig/<namn>`; bekräfta strukturen med Region Stockholms förvaltning före publicering. Canonical ska inte innehålla versionsnummer. Använd namnet konsekvent i paketnamn, repo och dokumentation.*
 
 ---
 
@@ -19,14 +19,15 @@
 ---
 
 ### Målgrupp
-*Ange målgrupper för IG:n, (speciellt viktigt om IG:n vänder sig till andra målgrupper än systemarkitekter och utvecklare, t ex levernatörer av vissa system, eller verksamhetsarkitektrer inom en viss verksamhet). Hänvisa gärna nya läsare till  [Inledning](introduction.html) och implementatörer till relevanta tekniska avsnitt, exempelvis [REST-interaktioner och sökparametrar](rest-interactions.html).*
+*Ange målgrupper för IG:n, exempelvis systemarkitekter, utvecklare, leverantörer och verksamhetsarkitekter. Hänvisa gärna nya läsare till [Inledning](introduction.html) och implementatörer till [REST-interaktioner och sökparametrar](rest-interactions.html).*
 
 
 ---
 
 ### Terminologi
 
-På [Inera Terminologitjänst](https://www.inera.se/tjanster/alla-tjanster-a-o/terminologitjanst-for-nationell-e-halsa/) finns alla refererade kodsystem och värdemängder som utvecklats av Inera.
+*Beskriv vilka kodsystem och värdemängder som används. Lägg till länkar till
+relevanta regionala eller nationella terminologikällor när de är fastställda.*
 
 ---
 
@@ -38,7 +39,7 @@ På [Inera Terminologitjänst](https://www.inera.se/tjanster/alla-tjanster-a-o/t
 
 ### Dokumentation
 
-Mer information om FHIR inom region Stockholm finns [här](https://vardgivarguiden.se/it-stod/informatik/region-stockholm-on-fhir/).
+Mer information finns på [Region Stockholm on FHIR](https://vardgivarguiden.se/it-stod/informatik/region-stockholm-on-fhir/).
 
 Information om hur denna IG förvaltas finns under [Om](about.html).
 

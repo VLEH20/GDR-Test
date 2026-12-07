@@ -1,6 +1,6 @@
-*Detta är beskrivningen av [Domännamn] i tjänstedomänen [tjänstedomän/supportprocess]. Denna Implementation Guide (IG) är baserad på RIVTA 2.1 [R2] och regleras genom arkitekturella beslut [R1].*
+*Beskriv [Domännamn], dess verksamhetskontext och tillämpliga arkitekturella beslut inom Region Stockholm. Lägg till länkar till generella riktlinjer när de finns.*
 
-*Denna IG är en kravspecifikation. Den ska fungera som ett teknikneutralt, formellt regelverk som reglerar integrationskrav för parter (tjänstekonsumenter och tjänsteproducenter) som avser ansluta system för samverkan enligt denna IG. IG:n är också ett viktigt underlag för skapandet av de tekniska artefakterna (FHIR-profiler och StructureDefinitions).*
+*Beskriv IG:ns syfte, avsedda användning och vilka integrationskrav som gäller för producenter och konsumenter. FHIR-profiler och andra tekniska artefakter kompletterar beskrivningen.*
 
 *Detta dokument kompletterar reglerna i de tekniska artefakterna. Tjänsteproducenter och tjänstekonsumenter ska med andra ord följa såväl de maskintolkbara reglerna i FHIR-profilerna, som de regler som uttrycks verbalt i detta dokument.*
 
